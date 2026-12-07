@@ -7,11 +7,15 @@ function App() {
     console.log("called")
   }
 
+   const onChangeInput =()=>{
+    console.log("called")
+  }
+
   return (
     <>
       <Button type='button' onClick={onClickEvent}/>
       <p>click here</p>
-      <Input type='text' value="name" placeolder="name"/>
+      <Input type='text' value="name" placeolder="name" id="1" onChange={onChangeInput}/>
     </>
   )
 }
