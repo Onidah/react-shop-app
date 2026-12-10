@@ -13,6 +13,7 @@ function App() {
     <>
      <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900">
       <Navbar/>
+      
       <Routes>
         <Route path="/" element={<Home/>}/>
         <Route path="/login" element={<Login/>}/>
