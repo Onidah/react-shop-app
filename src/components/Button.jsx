@@ -5,7 +5,7 @@ function Button({ children, type = "button", onClick }) {
     <button
       type={type}
       onClick={onClick}
-      className="w-full rounded-lg bg-slate-900 px-4 py-9 text-sm font-semibold text-white hover:bg-slate-700"
+      className="w-full rounded-lg bg-slate-900 px-4 py-5 text-sm font-semibold text-white hover:bg-slate-700"
     >
       {children}
     </button>
