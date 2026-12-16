@@ -5,6 +5,12 @@
       "email": "ssswsw",
       "pasword": "qqqq",
       "id": "UvvNDr4FrM0"
+    },
+    {
+      "name": "Onida",
+      "email": "onidahaxhaj@gmail.com",
+      "pasword": "qsq",
+      "id": "eUp9SDeyHAk"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

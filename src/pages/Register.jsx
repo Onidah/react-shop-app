@@ -1,12 +1,21 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Button from "../components/Button";
 import Input from "../components/Input";
+import { useNavigate } from "react-router-dom";
 
-function Register() {
+function Register({curentUser}) {
+  const navigate=useNavigate()
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [confirmPassword, setConfirmPasswprd] = useState("");
+
+
+  useEffect(()=>{
+    if(curentUser){
+      navigate("/products")
+    }
+  },[curentUser,navigate])
 
 const createAccount=(e)=>{
   e.preventDefault();
@@ -31,6 +40,10 @@ const createAccount=(e)=>{
       body:JSON.stringify(newUser)
     }).then((response)=>{
       return response.json()
+    }).then(()=>{
+      navigate("/login")
+    }).catch((error)=>{
+      console.log(error)
     })
   })
 }

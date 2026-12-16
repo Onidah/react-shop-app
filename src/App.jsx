@@ -1,4 +1,4 @@
-import {Routes,Route} from "react-router-dom"
+import {Routes,Route, useNavigate} from "react-router-dom"
 import Home from "./pages/Home"
 import Cart from "./pages/Cart"
 import Login from "./pages/Login"
@@ -6,8 +6,12 @@ import NotFound from "./pages/NotFound"
 import Products from "./pages/Products"
 import Register from "./pages/Register"
 import Navbar from "./components/Navbar"
+import { useState } from "react"
 function App() {
- 
+  
+ const naviage=useNavigate();
+ const[currentUser,setCurrentUser]=useState(null)
+ const []
 
   return (
     <>
